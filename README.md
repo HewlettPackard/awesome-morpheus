@@ -68,6 +68,8 @@ Plugins are server-side extensions installed into a Morpheus instance via the [M
 ### Platform Utilities
 
 - **Morpheus Uplink** - DNS/IPAM delegation to a parent Morpheus instance. [Marketplace](https://share.morpheusdata.com/plugin/morpheus-morpheusuplink-plugin) · [Source](https://github.com/gomorpheus/morpheus-morpheusuplink-plugin)
+- **VMware Custom Attributes** - View and manage vCenter custom attributes for VMware VMs from Morpheus. [Source](https://github.com/HewlettPackard/morpheus-vmware-customer-attributes-plugin)
+- **VMware CD/DVD Manager** - Browse datastores to mount or eject ISO images on VMware VMs from Morpheus. [Source](https://github.com/HewlettPackard/morpheus-vmware-iso-mount-plugin)
 
 ## Copilot Agents & Skills
 
